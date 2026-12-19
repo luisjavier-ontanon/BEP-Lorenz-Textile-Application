@@ -1,7 +1,7 @@
 # Geometric Mapping of the Lorenz Projection into a Bi-Elliptic Domain: Methodology and Textile Application
 
 **Author:** Luis Javier Ontañón García Pimentel  
-**Affiliation:** [Insert institutional affiliation]  
+**Affiliation:** Universidad Autónoma de San Luis Potosí 
 **Project:** EDIESCA 2026
 
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=YOUR_GITHUB_USERNAME/BEP-Lorenz-Textile-Application&file=BEP_Lorenz_Textile_Application.m)
