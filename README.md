@@ -127,6 +127,29 @@ An online version of the geometric construction is also available at:
 
 [Bi-Elliptic Geometry – GeoGebra](https://www.geogebra.org/m/kshfruyu)
 
+
+## Visual Results
+
+### 1. Textile realization
+
+The following image presents the textile application associated with the BEP Lorenz representation, based on the 6,501-point dataset.
+
+![BEP Lorenz textile realization](Figures/BEP_garment_6501.png)
+
+### 2. Correlation sums
+
+The following figure compares the correlation sums of the original Lorenz projection and the BEP Lorenz representation.
+
+![Correlation sums](Figures/fig_corr_sums.png)
+
+### 3. Local slopes
+
+The local slope analysis provides an additional diagnostic for assessing the stability of the selected scaling regions used in the correlation-dimension estimation.
+
+![Local slopes](Figures/fig_local_slopes.png)
+
+
+
 ## Reproducibility
 
 The MATLAB script provides the numerical procedure used to generate the BEP Lorenz representation and perform the associated geometric and correlation-dimension analyses.
